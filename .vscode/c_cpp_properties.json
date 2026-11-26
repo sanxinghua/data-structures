@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "name": "Win64 (w64devkit GCC)",
+      "includePath": ["${workspaceFolder}/src", "${workspaceFolder}/**"],
+      "compilerPath": "${workspaceFolder}/toolchain/w64devkit/bin/gcc.exe",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "windows-gcc-x64",
+      "compilerArgs": ["-std=c17", "-finput-charset=UTF-8", "-fexec-charset=UTF-8"]
+    }
+  ],
+  "version": 4
+}

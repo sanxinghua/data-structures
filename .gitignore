@@ -1,0 +1,27 @@
+# ---- 编译产物 ----
+build/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+
+# ---- 工具链（体积大，不进版本库）----
+toolchain/
+
+# ---- 调试 / 编辑器临时文件 ----
+*.ilk
+*.pdb
+*.suo
+*.log
+Thumbs.db
+desktop.ini
+
+# ---- VS Code 只保留团队共享的配置 ----
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+!.vscode/c_cpp_properties.json
+!.vscode/extensions.json

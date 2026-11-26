@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C: 调试当前文件",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\build\\${fileBasenameNoExtension}.exe",
+      "cwd": "${workspaceFolder}",
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "${workspaceFolder}\\toolchain\\w64devkit\\bin\\gdb.exe",
+      "setupCommands": [
+        { "text": "set charset UTF-8", "ignoreFailures": true }
+      ],
+      "preLaunchTask": "C: 编译当前文件"
+    }
+    // ------------------------------------------------------------------
+    // 只有一种情况需要动这里：程序里有 scanf / getchar 要键盘输入时，
+    // 把上面的 "externalConsole": false 改成 true（会弹独立控制台窗口）。
+    // 平时不用改，按 F5 直接用。
+    // ------------------------------------------------------------------
+  ]
+}
